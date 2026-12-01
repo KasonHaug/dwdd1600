@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Kason Haug">
+    <meta name="description" content="Learn about Kason Haug's Portfolio">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="kason.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Kason Haug's Prints</title>
+</head>
+
+<body>
+    <!--start the page header -->
+    <header>
+        <img src="images/logo.png" alt="Kason Haug's Logo" width="50" height="50">
+        <span>Kason Haug</span>
+    </header>
+
+    <!--start the page navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">About Me</a></li>
+            <li><a href="recentproject.html">Most Recent Project</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li class="active"><a href="prints.html">Prints</a></li>
+            <li><a href="socials.html">Socials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <!--start the main content -->
+    <main>
+
+        <h1>Prints</h1>
+
+        <div class="prints">
+            <figure>
+                <img src="images/awake_and_terrified.webp" alt="Finally Awake" width="300" height="200" loading="lazy">
+                <figcaption>Option 1: Awake and Terrified &mdash; $10</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/stars.webp" alt="Stars over dark mountains at night" width="300" height="200"
+                    loading="lazy">
+                <figcaption>Option 2: Stars &mdash; $10</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/i've_seen_these_hands.webp" alt="Reaching Out of her slumber" width="300" height="200"
+                    loading="lazy">
+                <figcaption>Option 3: I've seen these hands &mdash; $10</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/bedroom.webp" alt="Sunlight through sheer bedroom curtains" width="300" height="200"
+                    loading="lazy">
+                <figcaption>Option 4: Bedroom &mdash; $10</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/reeds.webp" alt="Tall grass at dusk" width="300" height="201" loading="lazy">
+                <figcaption>Option 5: Night Reeds &mdash; $10</figcaption>
+            </figure>
+
+
+            <figure class="tall">
+                <img src="images/finally_awake.webp" alt="Woman sitting in shadow against closet doors" width="300"
+                    height="450" loading="lazy">
+                <figcaption>Option 7: Finally Awake? &mdash; $10</figcaption>
+            </figure>
+
+            <figure class="tall">
+                <img src="images/where_am_i.webp" alt="Woman in a white dress in the dark" width="300" height="450"
+                    loading="lazy">
+                <figcaption>Option 8: Where am I? &mdash; $10</figcaption>
+            </figure>
+
+            <figure class="tall">
+                <img src="images/shadowed_woman.webp" alt="Face fading into shadow" width="300" height="450"
+                    loading="lazy">
+                <figcaption>Option 9: Shadowed Woman &mdash; $10</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/the_dream_in_the_house.webp" alt="image of the house the woman sleeps in" width="300"
+                    height="200" loading="lazy">
+                <figcaption>Option 6: Woman dreams of the house she's sleeping in &mdash; $10</figcaption>
+            </figure>
+
+        </div><!--end of prints gallery-->
+
+        <!--start the order form -->
+        <h2 class="order-title">Order a Print</h2>
+
+        <form method="get" class="myForm" action="thanks.html">
+
+            <fieldset>
+                <legend>Customer Information</legend>
+
+                <label>
+                    First Name*
+                    <input type="text" name="fName" required>
+                </label>
+
+                <label>
+                    Last Name*
+                    <input type="text" name="lName" required>
+                </label>
+
+                <label>
+                    Cell Number*
+                    <input type="tel" name="phone" placeholder="801-555-1234" required>
+                </label>
+
+                <label>
+                    Email*
+                    <input type="email" name="email" placeholder="you@example.com" required>
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Print Options &mdash; $10 each</legend>
+
+                <label>
+                    Print Size*
+                    <select name="size" required>
+                        <option value="">-- Choose a size --</option>
+                        <option value="4x6">4 x 6</option>
+                        <option value="5x7">5 x 7</option>
+                        <option value="8x10">8 x 10</option>
+                    </select>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option1" value="chosen">
+                    Option 1: Awake and Terrified
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option2" value="chosen">
+                    Option 2: Stars
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option3" value="chosen">
+                    Option 3: I've seen these hands
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option4" value="chosen">
+                    Option 4: Bedroom
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option5" value="chosen">
+                    Option 5: Night Reeds
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option6" value="chosen">
+                    Option 6: Woman dreams of the house she's sleeping in
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option7" value="chosen">
+                    Option 7: Finally Awake?
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option8" value="chosen">
+                    Option 8: Where am I?
+                </label>
+
+                <label>
+                    <input type="checkbox" name="option9" value="chosen">
+                    Option 9: Shadowed Woman
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Delivery Method</legend>
+
+                <label>
+                    <input type="radio" name="method" value="inperson" required>
+                    In-Person Delivery
+                </label>
+
+                <label>
+                    <input type="radio" name="method" value="mailed">
+                    Mailed
+                </label>
+
+                <label>
+                    Mailing Address (if mailed)
+                    <textarea name="address" class="address"></textarea>
+                </label>
+
+            </fieldset>
+
+            <label>
+                Comments
+                <textarea name="comments"></textarea>
+            </label>
+
+            <input type="submit" value="Place Order">
+
+        </form>
+
+    </main>
+    <!--start the page footer -->
+    <footer>
+        <p> &copy; 2026 &bull; Kason Haug &bull; Web Essentials </p>
+    </footer>
+
+</body>
+
+</html>
